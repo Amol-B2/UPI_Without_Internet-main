@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "UPI Mesh Demo",
+    "slug": "upi-mesh-demo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "upimesh",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.demo.upimesh",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Used to exchange encrypted demo payment packets with nearby devices."
+      }
+    },
+    "android": {
+      "package": "com.demo.upimesh",
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "ACCESS_FINE_LOCATION",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "modes": []
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}

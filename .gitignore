@@ -1,0 +1,13 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-local/
+mobile/android/
+mobile/ios/
